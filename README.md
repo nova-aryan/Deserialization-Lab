@@ -164,7 +164,7 @@ gzip -c data.json > data.json.gz
 
 Windows/Python (works everywhere):
 
-```
+```python
 python - <<EOF
 import gzip
 raw = open("data.json","rb").read()
@@ -184,7 +184,7 @@ SUPER_SECRET_KEY_2025
 
 Compute signature manually:
 
-```
+```python
 python - <<EOF
 import hmac, hashlib
 key = b"SUPER_SECRET_KEY_2025"
