@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hardened Challenge</title><link rel="stylesheet" href="/static/css/style.css"></head>
+<body>
+<div class="container">
+  <h2>Hardened Deserialization Challenge</h2>
+  <p>Click "Get Nonce" to obtain a short-lived nonce. Then craft a payload (gzip -> base64) and supply an HMAC-SHA256 signature in the <code>X-Signature</code> header.</p>
+  <div class="controls">
+    <button id="get-nonce" class="btn">Get Nonce</button>
+    <span id="nonce-info" style="margin-left:12px;color:#9aa4b2"></span>
+  </div>
+  <textarea id="payload" placeholder="Paste Base64 payload here"></textarea>
+  <div class="row">
+    <input id="signature" placeholder="X-Signature (hex)" style="flex:1;padding:8px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;font-family:monospace">
+    <button id="submit" class="btn">Submit Payload</button>
+    <button id="example" class="btn outline">Show Example Script</button>
+  </div>
+  <pre id="result" class="result"></pre>
+</div>
+<script src="/static/js/challenge_hard.js"></script>
+</body>
+</html>

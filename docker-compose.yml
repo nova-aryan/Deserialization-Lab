@@ -1,0 +1,7 @@
+services:
+  web:
+    build: .
+    ports:
+     - "5050:5000"
+    volumes:
+      - ./web:/app/web:ro

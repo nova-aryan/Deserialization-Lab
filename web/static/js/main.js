@@ -1,0 +1,1 @@
+async function checkStatus(){try{const res=await fetch('/api/status');const j=await res.json();console.log('status',j);}catch(e){} }checkStatus();
